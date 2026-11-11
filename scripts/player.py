@@ -91,5 +91,6 @@ class Player(entity.Physics_Entity, Damagable):
     def damaged(self, damage):
         self.health -= damage
         self.hit_timer = int(self.anims["hit"].speed * len(self.anims["hit"].rimages) * settings.FPS)
+        camera.shake_timer = damage
         if self.health < 0:
             self.health = 0

@@ -34,4 +34,10 @@ class After_Jump_Dust(Before_Jump_Dust):
             0.17,
             repeatable=False
         )
+
+class Spike_Dust(Before_Jump_Dust):
+    def __init__(self, coords):
+        self.x, self.y = coords
+        self.anim = animation.Animation("assets/platformer_metroidvania asset pack v1.01/miscellaneous sprites/spikes_trap_hit_wall_dust_effect_strip_3.png", settings.dust_scale, 3, 0.2, False)
+        
 dust_particles:list[Before_Jump_Dust | After_Jump_Dust] = []

@@ -1,5 +1,5 @@
 import pygame
-from scripts import settings, player, keybinding, level, particle, enemies, camera, item
+from scripts import settings, player, keybinding, level, particle, enemies, camera, item, spikes
 
 pygame.init()
 
@@ -15,6 +15,7 @@ settings.screen_h = screen_height
 
 level.load_level()
 item.load_items()
+spikes.load_spikes()
 
 main_player = player.Player((500, 500))
 enemies.load_enemies()
@@ -46,6 +47,7 @@ while True:
             if i.key == keybinding.right:
                 main_player.mr = False
     level.render(screen)
+    main_player_hitbox = main_player.get_hitbox()
     for dust in particle.dust_particles:
         dust.render(screen)
         dust.update()
@@ -61,5 +63,8 @@ while True:
         i.update(main_player)
         if main_player.get_hitbox().colliderect(i.get_hitbox()):
             i.state = "collected"
+    for spike in spikes.spikes:
+        spike.render(screen)
+        spike.update(main_player)
     camera.track((main_player.x, main_player.y))
     pygame.display.update()

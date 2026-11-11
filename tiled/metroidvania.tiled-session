@@ -5,43 +5,56 @@
     "fileStates": {
         "coins.tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 4
+            "scaleInDock": 11
         },
         "enemies.tsx": {
             "dynamicWrapping": true,
             "scaleInDock": 4,
             "scaleInEditor": 1
         },
+        "spike.tsx": {
+            "scaleInDock": 11,
+            "scaleInEditor": 1
+        },
+        "spikes_trap.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 11,
+            "scaleInEditor": 1
+        },
         "tileset_32x32(new).tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 4,
+            "scaleInDock": 11,
             "scaleInEditor": 1
         },
         "world.tmx": {
             "scale": 1,
-            "selectedLayer": 3,
+            "selectedLayer": 2,
             "viewCenter": {
-                "x": 1251,
-                "y": 1532.5
+                "x": 1240,
+                "y": 1333.5
             }
         }
     },
-    "last.imagePath": "C:/Users/Admin/OneDrive/Desktop/metroidvania/assets/platformer_metroidvania asset pack v1.01/hud elements",
+    "last.imagePath": "C:/Users/Admin/OneDrive/Desktop/metroidvania/assets/platformer_metroidvania asset pack v1.01/miscellaneous sprites",
     "map.lastUsedFormat": "tmx",
     "openFiles": [
         "world.tmx",
         "tileset_32x32(new).tsx",
-        "enemies.tsx"
+        "enemies.tsx",
+        "spikes_trap.tsx",
+        "spike.tsx"
     ],
     "project": "metroidvania.tiled-project",
     "recentFiles": [
+        "spike.tsx",
+        "spikes_trap.tsx",
         "enemies.tsx",
         "tileset_32x32(new).tsx",
         "world.tmx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
-        "height": 9,
-        "width": 9
+        "height": 16,
+        "width": 16
     }
 }
