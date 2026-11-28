@@ -1,5 +1,5 @@
 import pygame
-from scripts import settings, player, keybinding, level, particle, enemies, camera, item, spikes
+from scripts import settings, player, keybinding, level, particle, enemies, camera, item, spikes, door, console
 
 pygame.init()
 
@@ -16,6 +16,7 @@ settings.screen_h = screen_height
 level.load_level()
 item.load_items()
 spikes.load_spikes()
+door.load_button_and_doors()
 
 main_player = player.Player((500, 500))
 enemies.load_enemies()
@@ -25,10 +26,12 @@ while True:
     screen.fill((255, 255, 255))
     events = pygame.event.get()
     for i in events:
-        if i.type == pygame.KEYDOWN:
+        if i.type == pygame.KEYDOWN and not console.typing:
             if i.key == pygame.K_ESCAPE:
                 pygame.quit()
                 exit()
+            if i.key == pygame.K_BACKQUOTE:
+                console.console_on = not console.console_on
             if i.key == keybinding.left:
                 main_player.ml = True
             if i.key == keybinding.right:
@@ -41,7 +44,7 @@ while True:
                         enemy.took_damage = False
                     main_player.attack_timer = 0
                     main_player.state = "attack"
-        if i.type == pygame.KEYUP:
+        if i.type == pygame.KEYUP and not console.typing:
             if i.key == keybinding.left:
                 main_player.ml = False
             if i.key == keybinding.right:
@@ -66,5 +69,8 @@ while True:
     for spike in spikes.spikes:
         spike.render(screen)
         spike.update(main_player)
+    if console.console_on:
+        console.update(events, main_player)
+        console.render(screen)
     camera.track((main_player.x, main_player.y))
     pygame.display.update()

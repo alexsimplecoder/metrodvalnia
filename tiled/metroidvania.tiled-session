@@ -3,35 +3,44 @@
     "expandedProjectPaths": [
     ],
     "fileStates": {
+        "buttom.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 8,
+            "scaleInEditor": 1
+        },
         "coins.tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 11
+            "scaleInDock": 8
         },
         "enemies.tsx": {
             "dynamicWrapping": true,
-            "scaleInDock": 4,
+            "scaleInDock": 8,
             "scaleInEditor": 1
         },
         "spike.tsx": {
-            "scaleInDock": 11,
+            "scaleInDock": 8,
             "scaleInEditor": 1
         },
         "spikes_trap.tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 11,
+            "scaleInDock": 8,
+            "scaleInEditor": 1
+        },
+        "strange_door_closed.tsx": {
+            "scaleInDock": 8,
             "scaleInEditor": 1
         },
         "tileset_32x32(new).tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 11,
+            "scaleInDock": 8,
             "scaleInEditor": 1
         },
         "world.tmx": {
             "scale": 1,
-            "selectedLayer": 2,
+            "selectedLayer": 3,
             "viewCenter": {
-                "x": 1240,
-                "y": 1333.5
+                "x": 2306,
+                "y": 1575.5
             }
         }
     },
@@ -42,10 +51,14 @@
         "tileset_32x32(new).tsx",
         "enemies.tsx",
         "spikes_trap.tsx",
-        "spike.tsx"
+        "spike.tsx",
+        "strange_door_closed.tsx",
+        "buttom.tsx"
     ],
     "project": "metroidvania.tiled-project",
     "recentFiles": [
+        "buttom.tsx",
+        "strange_door_closed.tsx",
         "spike.tsx",
         "spikes_trap.tsx",
         "enemies.tsx",
@@ -54,7 +67,7 @@
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
-        "height": 16,
+        "height": 4,
         "width": 16
     }
 }

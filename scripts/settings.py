@@ -9,3 +9,4 @@ screen_h = 0
 camera_sensitivity = 15
 level_width = 0
 level_height = 0
+hitbox_on = False

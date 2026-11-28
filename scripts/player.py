@@ -22,7 +22,6 @@ class Player(entity.Physics_Entity, Damagable):
         self.damage = 30
         self.hit_timer = 0
         self.coins = 0
-
     def render(self, screen:pygame.Surface):
         if self.state != "attack":
             self.anims[self.state].render(screen, (self.x - camera.camerax, self.y - camera.cameray), self.dir)
