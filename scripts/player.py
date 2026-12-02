@@ -48,11 +48,11 @@ class Player(entity.Physics_Entity, Damagable):
             self.state = "idle"
             self.anims["attack"].reset()
         if self.ml == True and self.mr == False:
-            self.x -= 3
+            self.x -= self.moving_speed
             self.dir = "left"
             self.collision_x()
         if self.mr == True and self.ml == False:
-            self.x += 3
+            self.x += self.moving_speed
             self.dir = "right"
             self.collision_x()
         if self.vy < 0:

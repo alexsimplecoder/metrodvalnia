@@ -4,6 +4,7 @@ from scripts import utils, settings, camera
 
 pygame.init()
 
+hard_objects = []
 hard_blocks:dict[tuple[int, int], pygame.Rect] = {
 
 }
@@ -35,4 +36,7 @@ def get_collisions(phit:pygame.Rect) -> list[pygame.Rect]:
         for y in range(int(kletka_y1), int(kletka_y2 + 1)):
             if (x, y) in hard_blocks:
                 colliding_blocks.append(hard_blocks[(x, y)])
+    for hard_object in hard_objects:
+        if phit.colliderect(hard_object.get_hitbox()):
+            colliding_blocks.append(hard_object.get_hitbox())
     return colliding_blocks

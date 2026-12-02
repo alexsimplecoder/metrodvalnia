@@ -84,3 +84,6 @@ def get_command(command:str, player):
             settings.gravity = float(words_in_command_list[2])
         if words_in_command_list[1] == "player":
             setattr(player, words_in_command_list[2], float(words_in_command_list[3]))
+    if command == "god mode":
+        player.moving_speed = 10
+        player.jump_power = 10

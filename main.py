@@ -66,6 +66,12 @@ while True:
         i.update(main_player)
         if main_player.get_hitbox().colliderect(i.get_hitbox()):
             i.state = "collected"
+    for i in door.doors.values():
+        i.render(screen)
+        i.update()
+    for i in door.buttons.values():
+        i.render(screen)
+        i.update(main_player)
     for spike in spikes.spikes:
         spike.render(screen)
         spike.update(main_player)

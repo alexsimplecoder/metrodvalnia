@@ -37,10 +37,10 @@
         },
         "world.tmx": {
             "scale": 1,
-            "selectedLayer": 3,
+            "selectedLayer": 4,
             "viewCenter": {
-                "x": 2306,
-                "y": 1575.5
+                "x": 2376,
+                "y": 1821.5
             }
         }
     },

@@ -38,3 +38,6 @@ class Animation:
         self.index = 0
         self.time = 0
         self.finished = False
+
+    def current_image(self):
+        return self.images[self.index]
